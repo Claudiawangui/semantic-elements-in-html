@@ -1,0 +1,176 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>food and nutriotion blog</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>healthy bites:food and nutrition blog</h1>
+
+        <nav>
+            <a href="#healthy-plate">healthy plate</a>
+            <a href="#nutrition-tips">nutrition tips</a>
+            <a href="#video">watch video</a>
+            <a href="#contact">contact</a>
+        </nav>
+    </header>
+
+    <main>
+       
+        <section id="healthy-plate">
+            <h2>building a healthy plate</h2>
+
+            <article>
+                <h3>why a balanced meal matters</h3>
+
+                <figure>
+                    <img
+src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=300&h=200&fit=crop"
+alt="a balanced meal plate with fruits, vegetables, grains, and protein"
+width="300"
+height="200"
+>
+<figcaption>
+    a balanced plate includes fruits, vegetables, grains,protein, and water
+</figcaption>
+
+                </figure>
+                <p>
+                    a healthy plate gives our body the energy it needs to study, play, think, and grow.
+                    it shoukd include colourful fruits, fresh, vegetables, grains, and protein-rich food.
+                </p>
+
+                <p>
+                    learn abot healthy eating here:
+                    <a href="https.//www.myplate.gov/" target="_blank">
+                        my plate  nutrition guide
+                    </a>
+                </p>
+            </article>
+
+            <article>
+                <h3>smart snack choices</h3>
+
+                <figure>
+                <img src="https.//unsplash.com/photo-1498837167922-ddd27525d352?w=300&h=200&fit=crop"
+
+                alt="healthy snacks and fresh food ingridients"
+                width="300"
+                height="200"
+                >
+                <figcaption>
+                    healthy snacks can include friuts, nuts,yoghurt, or homemade food.
+                </figcaption>
+
+                </figure>
+                <p>
+                    snacks can be healthy when we choose foods that can give energy instead of only sugar.
+                    fruts, nuts, sprouts, nd yoghurt are better choices than chips and sugary drinks.
+                </p>
+
+
+                <p>
+                    explore more nutrition facts here:
+                    <a href="https://www.who.int/news-room/fact-sheets/detail/healthy-diet" target="_blank">
+WHO healthy diet guide
+</a>
+</p>
+</article>
+</section>
+<section id="nutrition-tips">
+    <h2>nutrition tips for students</h2>
+
+    <article>
+      <h3>drink enough water</h3>
+      
+      <p>
+        ater helps the body stay active,supports digestion, and keeps the brain focused.
+        students should carry a ater bottle and drink ater through out the day.
+      </p>
+    </article>
+
+    <article>
+        <h3>eat colourful food</h3>
+
+        <p>
+            different colours in fruits and vegetables give different nutriens .A colourful healthy-plate
+            often means a healthier plate.
+        </p>
+
+        <p>
+            read more about healthy food choices here:
+          <a href="https.//www.nutrition.gov/" target="_blank">
+            nutrition.gov
+          </a> 
+        </p>
+    </article>
+</section>
+
+  <aside>
+    <h2>Quick nutrition note</h2>
+
+    <div>
+        <p>
+         try this simple rule:fill half your plate ith fruits and vegetables, one quarter ith
+         grains, and one quarter with protein.   
+        </p>
+
+        <p>
+            share your healthy recipe here:
+            <a href="https://forms.gle/" target="_blank">
+                recipe submission form
+            </a>
+        </p>
+    </div>
+  </aside>                  
+
+<section id="video">
+    <h2>watch and learn about nutrition</h2>
+
+    <p>
+        watch this video to understand how food choices can support  healthy lifestyle.
+    </p>
+
+    <iframe
+    width="560"
+    height="315"
+   src="https://www.youtube.com/embed/xyQYa-ng6g"
+title="nutrition video"
+ allowfullscreen>
+</iframe>
+    </section>
+                
+ <section id="contact">
+    <h2>contact the nutrition blog team </h2>
+
+    <p>
+        have a healthy recipe or food tip to share? send it to us.
+    </p>
+
+    <p>
+        email
+        <a href="mailto:nutritionblog@example.com">
+     nutritionblog@example.com       
+        </a>
+    </p>
+ </section>               
+            
+        
+    </main>
+  <footer>
+    <p>2026 healthy bites food and nutrition blog. all right reserved</p>
+
+    <p>
+        learn more about healthy habbits:
+        <a href="https://www.nutrition.gov/" target="_blank">
+            nutrition.gov
+        </a>
+    </p>
+  </footer> 
+
+</body>
+</html>
